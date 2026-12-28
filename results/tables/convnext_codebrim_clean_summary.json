@@ -1,0 +1,468 @@
+{
+  "n_cal": 616,
+  "n_test": 632,
+  "vca_weight_logit": 0.65,
+  "accuracy": 0.7958860759493671,
+  "verb_accuracy": NaN,
+  "elicitation_acc_shift": NaN,
+  "ens_accuracy": 0.7958860759493671,
+  "macro_f1": 0.7239550250577577,
+  "balanced_accuracy": 0.7513425296208655,
+  "severe_fnr": 0.0031446540880503146,
+  "calibration_msp": {
+    "ece": 0.03918813691776483,
+    "ada_ece": 0.04019400709159523,
+    "brier": 0.11548975442481138
+  },
+  "mean_latency_orig_ms": 1.2895714556944031,
+  "mean_latency_vca_ms": 6.447857278472015,
+  "peak_vram_mb": 518.09521484375,
+  "scorers": {
+    "u_msp": {
+      "overall_error": 0.20411392405063292,
+      "accuracy": 0.7958860759493671,
+      "aurc": 0.051846825497928094,
+      "opt_aurc": 0.02241375048148664,
+      "e_aurc": 0.029433075016441455,
+      "failure_auroc": 0.8680167059657559,
+      "e_aurc_ci95": [
+        0.02131950452296461,
+        0.03956520743804945
+      ],
+      "failure_auroc_ci95": [
+        0.8311788024101896,
+        0.8956594866754387
+      ],
+      "operating_points": {
+        "0.05": {
+          "alpha": 0.05,
+          "delta": 0.1,
+          "tau": -Infinity,
+          "cal_coverage": 0.0,
+          "cal_emp_risk": 0.0,
+          "cal_ucb_risk": 1.0,
+          "coverage": 0.0,
+          "accepted_count": 0.0,
+          "selective_risk": 0.0,
+          "abstain_rate": 1.0,
+          "violated": 0.0
+        },
+        "0.10": {
+          "alpha": 0.1,
+          "delta": 0.1,
+          "tau": 0.15974120864179908,
+          "cal_coverage": 0.5,
+          "cal_emp_risk": 0.05519480519480519,
+          "cal_ucb_risk": 0.09773507224077077,
+          "coverage": 0.5775316455696202,
+          "accepted_count": 365.0,
+          "selective_risk": 0.0410958904109589,
+          "abstain_rate": 0.4224683544303798,
+          "violated": 0.0
+        },
+        "0.15": {
+          "alpha": 0.15,
+          "delta": 0.1,
+          "tau": 0.27661184807945205,
+          "cal_coverage": 0.650974025974026,
+          "cal_emp_risk": 0.10224438902743142,
+          "cal_ucb_risk": 0.14731252054444646,
+          "coverage": 0.6977848101265823,
+          "accepted_count": 441.0,
+          "selective_risk": 0.07256235827664399,
+          "abstain_rate": 0.30221518987341767,
+          "violated": 0.0
+        },
+        "0.20": {
+          "alpha": 0.2,
+          "delta": 0.1,
+          "tau": 0.3550883399433862,
+          "cal_coverage": 0.75,
+          "cal_emp_risk": 0.13852813852813853,
+          "cal_ucb_risk": 0.18475399479777,
+          "coverage": 0.7563291139240507,
+          "accepted_count": 478.0,
+          "selective_risk": 0.09832635983263599,
+          "abstain_rate": 0.24367088607594933,
+          "violated": 0.0
+        }
+      }
+    },
+    "u_margin": {
+      "overall_error": 0.20411392405063292,
+      "accuracy": 0.7958860759493671,
+      "aurc": 0.053233941454009885,
+      "opt_aurc": 0.02241375048148664,
+      "e_aurc": 0.030820190972523247,
+      "failure_auroc": 0.8628692958527904,
+      "e_aurc_ci95": [
+        0.022113668014171146,
+        0.04160515487431927
+      ],
+      "failure_auroc_ci95": [
+        0.8277264152249809,
+        0.8906583795917673
+      ],
+      "operating_points": {
+        "0.05": {
+          "alpha": 0.05,
+          "delta": 0.1,
+          "tau": -Infinity,
+          "cal_coverage": 0.0,
+          "cal_emp_risk": 0.0,
+          "cal_ucb_risk": 1.0,
+          "coverage": 0.0,
+          "accepted_count": 0.0,
+          "selective_risk": 0.0,
+          "abstain_rate": 1.0,
+          "violated": 0.0
+        },
+        "0.10": {
+          "alpha": 0.1,
+          "delta": 0.1,
+          "tau": 0.20361603021114816,
+          "cal_coverage": 0.4512987012987013,
+          "cal_emp_risk": 0.039568345323741004,
+          "cal_ucb_risk": 0.08021199724147013,
+          "coverage": 0.5316455696202531,
+          "accepted_count": 336.0,
+          "selective_risk": 0.023809523809523808,
+          "abstain_rate": 0.4683544303797469,
+          "violated": 0.0
+        },
+        "0.15": {
+          "alpha": 0.15,
+          "delta": 0.1,
+          "tau": 0.35635686823831736,
+          "cal_coverage": 0.6006493506493507,
+          "cal_emp_risk": 0.08378378378378379,
+          "cal_ucb_risk": 0.12781614577894101,
+          "coverage": 0.6661392405063291,
+          "accepted_count": 421.0,
+          "selective_risk": 0.0688836104513064,
+          "abstain_rate": 0.3338607594936709,
+          "violated": 0.0
+        },
+        "0.20": {
+          "alpha": 0.2,
+          "delta": 0.1,
+          "tau": 0.5626951672638798,
+          "cal_coverage": 0.75,
+          "cal_emp_risk": 0.14285714285714285,
+          "cal_ucb_risk": 0.18956606711387397,
+          "coverage": 0.7515822784810127,
+          "accepted_count": 475.0,
+          "selective_risk": 0.09263157894736843,
+          "abstain_rate": 0.24841772151898733,
+          "violated": 0.0
+        }
+      }
+    },
+    "u_entropy": {
+      "overall_error": 0.20411392405063292,
+      "accuracy": 0.7958860759493671,
+      "aurc": 0.051834027028225566,
+      "opt_aurc": 0.02241375048148664,
+      "e_aurc": 0.029420276546738927,
+      "failure_auroc": 0.8668916732165148,
+      "e_aurc_ci95": [
+        0.02206885678476053,
+        0.039684223860292356
+      ],
+      "failure_auroc_ci95": [
+        0.8337225918745093,
+        0.8922053582586285
+      ],
+      "operating_points": {
+        "0.05": {
+          "alpha": 0.05,
+          "delta": 0.1,
+          "tau": -Infinity,
+          "cal_coverage": 0.0,
+          "cal_emp_risk": 0.0,
+          "cal_ucb_risk": 1.0,
+          "coverage": 0.0,
+          "accepted_count": 0.0,
+          "selective_risk": 0.0,
+          "abstain_rate": 1.0,
+          "violated": 0.0
+        },
+        "0.10": {
+          "alpha": 0.1,
+          "delta": 0.1,
+          "tau": 0.35101259664459505,
+          "cal_coverage": 0.5,
+          "cal_emp_risk": 0.05194805194805195,
+          "cal_ucb_risk": 0.09363011456320605,
+          "coverage": 0.5775316455696202,
+          "accepted_count": 365.0,
+          "selective_risk": 0.03561643835616438,
+          "abstain_rate": 0.4224683544303798,
+          "violated": 0.0
+        },
+        "0.15": {
+          "alpha": 0.15,
+          "delta": 0.1,
+          "tau": 0.45063042110175705,
+          "cal_coverage": 0.6006493506493507,
+          "cal_emp_risk": 0.07837837837837838,
+          "cal_ucb_risk": 0.12139739503846127,
+          "coverage": 0.6582278481012658,
+          "accepted_count": 416.0,
+          "selective_risk": 0.057692307692307696,
+          "abstain_rate": 0.3417721518987342,
+          "violated": 0.0
+        },
+        "0.20": {
+          "alpha": 0.2,
+          "delta": 0.1,
+          "tau": 0.5741155608201095,
+          "cal_coverage": 0.75,
+          "cal_emp_risk": 0.1406926406926407,
+          "cal_ucb_risk": 0.1871616616073148,
+          "coverage": 0.7879746835443038,
+          "accepted_count": 498.0,
+          "selective_risk": 0.12048192771084337,
+          "abstain_rate": 0.21202531645569622,
+          "violated": 0.0
+        }
+      }
+    },
+    "u_vis": {
+      "overall_error": 0.20411392405063292,
+      "accuracy": 0.7958860759493671,
+      "aurc": 0.06221284798576532,
+      "opt_aurc": 0.02241375048148664,
+      "e_aurc": 0.03979909750427868,
+      "failure_auroc": 0.8295035985636569,
+      "e_aurc_ci95": [
+        0.03060210710520022,
+        0.05169560177987144
+      ],
+      "failure_auroc_ci95": [
+        0.7935762862924596,
+        0.8590449584874276
+      ],
+      "operating_points": {
+        "0.05": {
+          "alpha": 0.05,
+          "delta": 0.1,
+          "tau": -Infinity,
+          "cal_coverage": 0.0,
+          "cal_emp_risk": 0.0,
+          "cal_ucb_risk": 1.0,
+          "coverage": 0.0,
+          "accepted_count": 0.0,
+          "selective_risk": 0.0,
+          "abstain_rate": 1.0,
+          "violated": 0.0
+        },
+        "0.10": {
+          "alpha": 0.1,
+          "delta": 0.1,
+          "tau": 0.0147212901203252,
+          "cal_coverage": 0.35064935064935066,
+          "cal_emp_risk": 0.041666666666666664,
+          "cal_ucb_risk": 0.09024484301826731,
+          "coverage": 0.43354430379746833,
+          "accepted_count": 274.0,
+          "selective_risk": 0.025547445255474453,
+          "abstain_rate": 0.5664556962025317,
+          "violated": 0.0
+        },
+        "0.15": {
+          "alpha": 0.15,
+          "delta": 0.1,
+          "tau": 0.0261589976613012,
+          "cal_coverage": 0.5503246753246753,
+          "cal_emp_risk": 0.0855457227138643,
+          "cal_ucb_risk": 0.13221167472296352,
+          "coverage": 0.615506329113924,
+          "accepted_count": 389.0,
+          "selective_risk": 0.06683804627249357,
+          "abstain_rate": 0.384493670886076,
+          "violated": 0.0
+        },
+        "0.20": {
+          "alpha": 0.2,
+          "delta": 0.1,
+          "tau": 0.037026973765057106,
+          "cal_coverage": 0.6996753246753247,
+          "cal_emp_risk": 0.13921113689095127,
+          "cal_ucb_risk": 0.18732607293400216,
+          "coverage": 0.745253164556962,
+          "accepted_count": 471.0,
+          "selective_risk": 0.11464968152866242,
+          "abstain_rate": 0.254746835443038,
+          "violated": 0.0
+        }
+      }
+    },
+    "u_ens_margin": {
+      "overall_error": 0.20411392405063292,
+      "accuracy": 0.7958860759493671,
+      "aurc": 0.05302667647894287,
+      "opt_aurc": 0.02241375048148664,
+      "e_aurc": 0.030612925997456235,
+      "failure_auroc": 0.865335121056606,
+      "e_aurc_ci95": [
+        0.021626781004399635,
+        0.04242227683457792
+      ],
+      "failure_auroc_ci95": [
+        0.8301997475926991,
+        0.8946588424291148
+      ],
+      "operating_points": {
+        "0.05": {
+          "alpha": 0.05,
+          "delta": 0.1,
+          "tau": -Infinity,
+          "cal_coverage": 0.0,
+          "cal_emp_risk": 0.0,
+          "cal_ucb_risk": 1.0,
+          "coverage": 0.0,
+          "accepted_count": 0.0,
+          "selective_risk": 0.0,
+          "abstain_rate": 1.0,
+          "violated": 0.0
+        },
+        "0.10": {
+          "alpha": 0.1,
+          "delta": 0.1,
+          "tau": 0.217736471953618,
+          "cal_coverage": 0.4512987012987013,
+          "cal_emp_risk": 0.04316546762589928,
+          "cal_ucb_risk": 0.08496325791586021,
+          "coverage": 0.5427215189873418,
+          "accepted_count": 343.0,
+          "selective_risk": 0.03498542274052478,
+          "abstain_rate": 0.4572784810126582,
+          "violated": 0.0
+        },
+        "0.15": {
+          "alpha": 0.15,
+          "delta": 0.1,
+          "tau": 0.4471275026932642,
+          "cal_coverage": 0.650974025974026,
+          "cal_emp_risk": 0.09975062344139651,
+          "cal_ucb_risk": 0.1444324814268593,
+          "coverage": 0.7009493670886076,
+          "accepted_count": 443.0,
+          "selective_risk": 0.0744920993227991,
+          "abstain_rate": 0.29905063291139244,
+          "violated": 0.0
+        },
+        "0.20": {
+          "alpha": 0.2,
+          "delta": 0.1,
+          "tau": 0.5772361251854815,
+          "cal_coverage": 0.75,
+          "cal_emp_risk": 0.14285714285714285,
+          "cal_ucb_risk": 0.18956606711387397,
+          "coverage": 0.7579113924050633,
+          "accepted_count": 479.0,
+          "selective_risk": 0.0918580375782881,
+          "abstain_rate": 0.24208860759493667,
+          "violated": 0.0
+        }
+      }
+    },
+    "u_vca": {
+      "overall_error": 0.20411392405063292,
+      "accuracy": 0.7958860759493671,
+      "aurc": 0.053888457604524306,
+      "opt_aurc": 0.02241375048148664,
+      "e_aurc": 0.03147470712303767,
+      "failure_auroc": 0.8607733444295468,
+      "e_aurc_ci95": [
+        0.02320963882936429,
+        0.040959440357298496
+      ],
+      "failure_auroc_ci95": [
+        0.8282679443523314,
+        0.8877141087361442
+      ],
+      "operating_points": {
+        "0.05": {
+          "alpha": 0.05,
+          "delta": 0.1,
+          "tau": -Infinity,
+          "cal_coverage": 0.0,
+          "cal_emp_risk": 0.0,
+          "cal_ucb_risk": 1.0,
+          "coverage": 0.0,
+          "accepted_count": 0.0,
+          "selective_risk": 0.0,
+          "abstain_rate": 1.0,
+          "violated": 0.0
+        },
+        "0.10": {
+          "alpha": 0.1,
+          "delta": 0.1,
+          "tau": 0.4665584415584415,
+          "cal_coverage": 0.4512987012987013,
+          "cal_emp_risk": 0.050359712230215826,
+          "cal_ucb_risk": 0.09431115605079658,
+          "coverage": 0.5443037974683544,
+          "accepted_count": 344.0,
+          "selective_risk": 0.03197674418604651,
+          "abstain_rate": 0.45569620253164556,
+          "violated": 0.0
+        },
+        "0.15": {
+          "alpha": 0.15,
+          "delta": 0.1,
+          "tau": 0.6505681818181819,
+          "cal_coverage": 0.650974025974026,
+          "cal_emp_risk": 0.09476309226932668,
+          "cal_ucb_risk": 0.13865067191600228,
+          "coverage": 0.6977848101265823,
+          "accepted_count": 441.0,
+          "selective_risk": 0.07936507936507936,
+          "abstain_rate": 0.30221518987341767,
+          "violated": 0.0
+        },
+        "0.20": {
+          "alpha": 0.2,
+          "delta": 0.1,
+          "tau": 0.7325487012987013,
+          "cal_coverage": 0.75,
+          "cal_emp_risk": 0.13852813852813853,
+          "cal_ucb_risk": 0.18475399479777,
+          "coverage": 0.7531645569620253,
+          "accepted_count": 476.0,
+          "selective_risk": 0.10084033613445378,
+          "abstain_rate": 0.24683544303797467,
+          "violated": 0.0
+        }
+      }
+    }
+  },
+  "wilcoxon_vca_vs": {
+    "u_msp": {
+      "mean_diff": 0.002087262862416291,
+      "ci95_low": 0.0003353827898880651,
+      "ci95_high": 0.004445895057992325,
+      "p_value": 1.4579385692155708e-34
+    },
+    "u_margin": {
+      "mean_diff": 0.0007782646587331798,
+      "ci95_low": -0.0009716428808490145,
+      "ci95_high": 0.002772898764817242,
+      "p_value": 1.5287516989650496e-19
+    },
+    "u_entropy": {
+      "mean_diff": 0.00207201356005139,
+      "ci95_low": -0.0006208402064207117,
+      "ci95_high": 0.0060865342498155756,
+      "p_value": 3.8851222741542233e-31
+    },
+    "u_vis": {
+      "mean_diff": -0.008729567296050449,
+      "ci95_low": -0.01289246047136917,
+      "ci95_high": -0.004874232642970125,
+      "p_value": 1.4361464127613523e-34
+    }
+  }
+}

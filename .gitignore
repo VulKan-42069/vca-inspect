@@ -1,0 +1,39 @@
+# Python / uv / local toolchains & caches
+.venv/
+.cache/
+.tools/
+.licenses/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Downloaded public dataset imagery (reproducible via scripts/prepare_datasets.py)
+data/raw/
+data/processed/
+data/rdd2022/
+data/codebrim/
+
+# Large per-image raw JSONL inference logs (keep results/tables/master_results.json)
+results/raw/
+results/raw_logits/
+
+# Unpublished manuscripts & private submission materials (held back during peer review)
+paper/
+paper_itcon/
+
+# LaTeX intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# OS / Editor / Secrets
+.DS_Store
+Thumbs.db
+.vscode/
+.env

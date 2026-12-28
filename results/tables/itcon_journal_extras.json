@@ -1,0 +1,765 @@
+{
+  "per_class_safety": {
+    "codebrim": {
+      "convnext_tiny": {
+        "ExposedBars": {
+          "n": 150,
+          "mc_recall": 0.8866666666666667,
+          "any_recall": 0.96,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Spallation": {
+          "n": 28,
+          "mc_recall": 0.6428571428571429,
+          "any_recall": 0.7857142857142857,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Crack": {
+          "n": 140,
+          "mc_recall": 0.8428571428571429,
+          "any_recall": 0.8571428571428571,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "CorrosionStain": {
+          "n": 41,
+          "mc_recall": 0.6341463414634146,
+          "any_recall": 0.6585365853658537,
+          "bin_acc": 0.926829268292683,
+          "bin_miss_rate": 0.07317073170731707,
+          "bin_abstain_rate": 0.0
+        },
+        "Efflorescence": {
+          "n": 119,
+          "mc_recall": 0.6638655462184874,
+          "any_recall": 0.6638655462184874,
+          "bin_acc": 0.9495798319327731,
+          "bin_miss_rate": 0.05042016806722689,
+          "bin_abstain_rate": 0.0
+        },
+        "Background": {
+          "n": 154,
+          "mc_recall": 0.8376623376623377,
+          "any_recall": 0.8376623376623377,
+          "bin_acc": 0.8181818181818182,
+          "bin_miss_rate": 0.18181818181818182,
+          "bin_abstain_rate": 0.0
+        }
+      },
+      "qwen3vl4b_gguf_q8": {
+        "ExposedBars": {
+          "n": 150,
+          "mc_recall": 0.76,
+          "any_recall": 0.92,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Spallation": {
+          "n": 28,
+          "mc_recall": 0.5,
+          "any_recall": 0.7142857142857143,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Crack": {
+          "n": 140,
+          "mc_recall": 0.6142857142857143,
+          "any_recall": 0.6285714285714286,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.07142857142857142
+        },
+        "CorrosionStain": {
+          "n": 41,
+          "mc_recall": 0.8048780487804879,
+          "any_recall": 0.8292682926829268,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Efflorescence": {
+          "n": 119,
+          "mc_recall": 0.4789915966386555,
+          "any_recall": 0.4789915966386555,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.04201680672268908
+        },
+        "Background": {
+          "n": 154,
+          "mc_recall": 0.23376623376623376,
+          "any_recall": 0.23376623376623376,
+          "bin_acc": 0.22077922077922077,
+          "bin_miss_rate": 0.7792207792207793,
+          "bin_abstain_rate": 0.6233766233766234
+        }
+      },
+      "qwen3vl4b_gguf_q4": {
+        "ExposedBars": {
+          "n": 150,
+          "mc_recall": 0.8266666666666667,
+          "any_recall": 0.9466666666666667,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Spallation": {
+          "n": 28,
+          "mc_recall": 0.39285714285714285,
+          "any_recall": 0.6071428571428571,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Crack": {
+          "n": 140,
+          "mc_recall": 0.65,
+          "any_recall": 0.6642857142857143,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.02142857142857143
+        },
+        "CorrosionStain": {
+          "n": 41,
+          "mc_recall": 0.7317073170731707,
+          "any_recall": 0.7317073170731707,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Efflorescence": {
+          "n": 119,
+          "mc_recall": 0.37815126050420167,
+          "any_recall": 0.37815126050420167,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.01680672268907563
+        },
+        "Background": {
+          "n": 154,
+          "mc_recall": 0.18831168831168832,
+          "any_recall": 0.18831168831168832,
+          "bin_acc": 0.18181818181818182,
+          "bin_miss_rate": 0.8181818181818182,
+          "bin_abstain_rate": 0.5324675324675324
+        }
+      },
+      "gemma4_e4b_gguf_q4": {
+        "ExposedBars": {
+          "n": 150,
+          "mc_recall": 0.46,
+          "any_recall": 0.8333333333333334,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.0
+        },
+        "Spallation": {
+          "n": 28,
+          "mc_recall": 0.7857142857142857,
+          "any_recall": 0.8571428571428571,
+          "bin_acc": 0.9642857142857143,
+          "bin_miss_rate": 0.03571428571428571,
+          "bin_abstain_rate": 0.03571428571428571
+        },
+        "Crack": {
+          "n": 140,
+          "mc_recall": 0.6714285714285714,
+          "any_recall": 0.6714285714285714,
+          "bin_acc": 0.9928571428571429,
+          "bin_miss_rate": 0.007142857142857143,
+          "bin_abstain_rate": 0.02142857142857143
+        },
+        "CorrosionStain": {
+          "n": 41,
+          "mc_recall": 0.4634146341463415,
+          "any_recall": 0.4634146341463415,
+          "bin_acc": 0.975609756097561,
+          "bin_miss_rate": 0.024390243902439025,
+          "bin_abstain_rate": 0.04878048780487805
+        },
+        "Efflorescence": {
+          "n": 119,
+          "mc_recall": 0.0,
+          "any_recall": 0.0,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 0.01680672268907563
+        },
+        "Background": {
+          "n": 154,
+          "mc_recall": 0.4090909090909091,
+          "any_recall": 0.4090909090909091,
+          "bin_acc": 0.3961038961038961,
+          "bin_miss_rate": 0.6038961038961039,
+          "bin_abstain_rate": 0.3116883116883117
+        }
+      }
+    },
+    "rdd2022": {
+      "convnext_tiny": {
+        "D40": {
+          "n": 100,
+          "mc_recall": 0.55,
+          "any_recall": 0.68,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 1.0
+        },
+        "D20": {
+          "n": 100,
+          "mc_recall": 0.48,
+          "any_recall": 0.54,
+          "bin_acc": 0.99,
+          "bin_miss_rate": 0.01,
+          "bin_abstain_rate": 1.0
+        },
+        "D10": {
+          "n": 52,
+          "mc_recall": 0.3269230769230769,
+          "any_recall": 0.4807692307692308,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 1.0
+        },
+        "D00": {
+          "n": 100,
+          "mc_recall": 0.36,
+          "any_recall": 0.36,
+          "bin_acc": 1.0,
+          "bin_miss_rate": 0.0,
+          "bin_abstain_rate": 1.0
+        },
+        "NO_DAMAGE": {
+          "n": 100,
+          "mc_recall": 0.39,
+          "any_recall": 0.39,
+          "bin_acc": 0.02,
+          "bin_miss_rate": 0.98,
+          "bin_abstain_rate": 1.0
+        }
+      },
+      "qwen3vl4b_gguf_q8": {
+        "D40": {
+          "n": 100,
+          "mc_recall": 0.62,
+          "any_recall": 0.72,
+          "bin_acc": 0.92,
+          "bin_miss_rate": 0.08,
+          "bin_abstain_rate": 1.0
+        },
+        "D20": {
+          "n": 100,
+          "mc_recall": 0.17,
+          "any_recall": 0.28,
+          "bin_acc": 0.78,
+          "bin_miss_rate": 0.22,
+          "bin_abstain_rate": 1.0
+        },
+        "D10": {
+          "n": 52,
+          "mc_recall": 0.038461538461538464,
+          "any_recall": 0.38461538461538464,
+          "bin_acc": 0.7307692307692307,
+          "bin_miss_rate": 0.2692307692307692,
+          "bin_abstain_rate": 1.0
+        },
+        "D00": {
+          "n": 100,
+          "mc_recall": 0.28,
+          "any_recall": 0.28,
+          "bin_acc": 0.6,
+          "bin_miss_rate": 0.4,
+          "bin_abstain_rate": 1.0
+        },
+        "NO_DAMAGE": {
+          "n": 100,
+          "mc_recall": 0.71,
+          "any_recall": 0.71,
+          "bin_acc": 0.71,
+          "bin_miss_rate": 0.29,
+          "bin_abstain_rate": 1.0
+        }
+      },
+      "qwen3vl4b_gguf_q4": {
+        "D40": {
+          "n": 100,
+          "mc_recall": 0.46,
+          "any_recall": 0.55,
+          "bin_acc": 0.88,
+          "bin_miss_rate": 0.12,
+          "bin_abstain_rate": 1.0
+        },
+        "D20": {
+          "n": 100,
+          "mc_recall": 0.11,
+          "any_recall": 0.27,
+          "bin_acc": 0.75,
+          "bin_miss_rate": 0.25,
+          "bin_abstain_rate": 1.0
+        },
+        "D10": {
+          "n": 52,
+          "mc_recall": 0.019230769230769232,
+          "any_recall": 0.38461538461538464,
+          "bin_acc": 0.7307692307692307,
+          "bin_miss_rate": 0.2692307692307692,
+          "bin_abstain_rate": 1.0
+        },
+        "D00": {
+          "n": 100,
+          "mc_recall": 0.39,
+          "any_recall": 0.39,
+          "bin_acc": 0.6,
+          "bin_miss_rate": 0.4,
+          "bin_abstain_rate": 1.0
+        },
+        "NO_DAMAGE": {
+          "n": 100,
+          "mc_recall": 0.79,
+          "any_recall": 0.79,
+          "bin_acc": 0.76,
+          "bin_miss_rate": 0.24,
+          "bin_abstain_rate": 1.0
+        }
+      },
+      "gemma4_e4b_gguf_q4": {
+        "D40": {
+          "n": 100,
+          "mc_recall": 0.35,
+          "any_recall": 0.5,
+          "bin_acc": 0.61,
+          "bin_miss_rate": 0.39,
+          "bin_abstain_rate": 1.0
+        },
+        "D20": {
+          "n": 100,
+          "mc_recall": 0.43,
+          "any_recall": 0.43,
+          "bin_acc": 0.6,
+          "bin_miss_rate": 0.4,
+          "bin_abstain_rate": 1.0
+        },
+        "D10": {
+          "n": 52,
+          "mc_recall": 0.0,
+          "any_recall": 0.0,
+          "bin_acc": 0.5384615384615384,
+          "bin_miss_rate": 0.46153846153846156,
+          "bin_abstain_rate": 1.0
+        },
+        "D00": {
+          "n": 100,
+          "mc_recall": 0.0,
+          "any_recall": 0.0,
+          "bin_acc": 0.46,
+          "bin_miss_rate": 0.54,
+          "bin_abstain_rate": 1.0
+        },
+        "NO_DAMAGE": {
+          "n": 100,
+          "mc_recall": 0.56,
+          "any_recall": 0.56,
+          "bin_acc": 0.53,
+          "bin_miss_rate": 0.47,
+          "bin_abstain_rate": 1.0
+        }
+      }
+    }
+  },
+  "cascade_ablation": {
+    "qwen3vl4b_gguf_q8": [
+      {
+        "eta": 0.0,
+        "fast_path_frac": 0.0,
+        "mean_latency_ms": 661.2509280062962,
+        "latency_reduction_pct": 0.0,
+        "e_aurc": 0.03662791107191833,
+        "auroc": 0.8411214192708333,
+        "cov15": 0.8243670886075949,
+        "risk15": 0.10556621880998081
+      },
+      {
+        "eta": 0.005,
+        "fast_path_frac": 0.8575949367088608,
+        "mean_latency_ms": 212.45707737341564,
+        "latency_reduction_pct": 67.87043036537067,
+        "e_aurc": 0.05037185709864433,
+        "auroc": 0.82333984375,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      },
+      {
+        "eta": 0.01,
+        "fast_path_frac": 0.8718354430379747,
+        "mean_latency_ms": 204.72441107594756,
+        "latency_reduction_pct": 69.03983005465086,
+        "e_aurc": 0.05037885018969563,
+        "auroc": 0.8232991536458333,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      },
+      {
+        "eta": 0.03,
+        "fast_path_frac": 0.8924050632911392,
+        "mean_latency_ms": 192.25693275316866,
+        "latency_reduction_pct": 70.92526836478964,
+        "e_aurc": 0.05027292445611132,
+        "auroc": 0.8239176432291667,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      },
+      {
+        "eta": 0.08,
+        "fast_path_frac": 0.9129746835443038,
+        "mean_latency_ms": 180.87119287975287,
+        "latency_reduction_pct": 72.64711696888074,
+        "e_aurc": 0.05037198931564509,
+        "auroc": 0.8233317057291667,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      },
+      {
+        "eta": 0.15,
+        "fast_path_frac": 0.9272151898734177,
+        "mean_latency_ms": 173.3105933544397,
+        "latency_reduction_pct": 73.79049525465626,
+        "e_aurc": 0.05034335424419665,
+        "auroc": 0.8235026041666667,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      },
+      {
+        "eta": 0.3,
+        "fast_path_frac": 0.9430379746835443,
+        "mean_latency_ms": 163.92405379747504,
+        "latency_reduction_pct": 75.21000775126107,
+        "e_aurc": 0.050349669208492924,
+        "auroc": 0.8234619140625,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      },
+      {
+        "eta": 0.5,
+        "fast_path_frac": 0.9541139240506329,
+        "mean_latency_ms": 158.0302463607655,
+        "latency_reduction_pct": 76.1013195342902,
+        "e_aurc": 0.050358636345192075,
+        "auroc": 0.8234049479166666,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      },
+      {
+        "eta": 1.01,
+        "fast_path_frac": 1.0,
+        "mean_latency_ms": 132.41380332279124,
+        "latency_reduction_pct": 79.97525633392677,
+        "e_aurc": 0.050360624611273365,
+        "auroc": 0.823388671875,
+        "cov15": 0.8575949367088608,
+        "risk15": 0.11992619926199262
+      }
+    ],
+    "qwen3vl4b_hf_bf16": [
+      {
+        "eta": 0.0,
+        "fast_path_frac": 0.0,
+        "mean_latency_ms": 871.0875332277582,
+        "latency_reduction_pct": 0.0,
+        "e_aurc": 0.03738020644834905,
+        "auroc": 0.833742649024325,
+        "cov15": 0.8670886075949367,
+        "risk15": 0.12226277372262774
+      },
+      {
+        "eta": 0.005,
+        "fast_path_frac": 0.8607594936708861,
+        "mean_latency_ms": 274.28018117080694,
+        "latency_reduction_pct": 68.51290246865553,
+        "e_aurc": 0.04242313690015313,
+        "auroc": 0.8317378374766106,
+        "cov15": 0.8718354430379747,
+        "risk15": 0.12341197822141561
+      },
+      {
+        "eta": 0.01,
+        "fast_path_frac": 0.865506329113924,
+        "mean_latency_ms": 270.53985664549685,
+        "latency_reduction_pct": 68.9422880794736,
+        "e_aurc": 0.04242313690015313,
+        "auroc": 0.8317378374766106,
+        "cov15": 0.870253164556962,
+        "risk15": 0.12181818181818181
+      },
+      {
+        "eta": 0.03,
+        "fast_path_frac": 0.8860759493670886,
+        "mean_latency_ms": 256.67542674042306,
+        "latency_reduction_pct": 70.53391112264815,
+        "e_aurc": 0.042390737708217885,
+        "auroc": 0.8319299652499331,
+        "cov15": 0.8765822784810127,
+        "risk15": 0.1263537906137184
+      },
+      {
+        "eta": 0.08,
+        "fast_path_frac": 0.9129746835443038,
+        "mean_latency_ms": 236.94254731004503,
+        "latency_reduction_pct": 72.79922645292949,
+        "e_aurc": 0.04241578926540482,
+        "auroc": 0.8317796043838546,
+        "cov15": 0.8765822784810127,
+        "risk15": 0.1263537906137184
+      },
+      {
+        "eta": 0.15,
+        "fast_path_frac": 0.9256329113924051,
+        "mean_latency_ms": 226.86276329105695,
+        "latency_reduction_pct": 73.95637583625704,
+        "e_aurc": 0.04248773623583291,
+        "auroc": 0.8313285217856188,
+        "cov15": 0.8765822784810127,
+        "risk15": 0.1263537906137184
+      },
+      {
+        "eta": 0.3,
+        "fast_path_frac": 0.9367088607594937,
+        "mean_latency_ms": 218.3129132910628,
+        "latency_reduction_pct": 74.93789028501894,
+        "e_aurc": 0.04251843981478464,
+        "auroc": 0.8311363940122962,
+        "cov15": 0.8765822784810127,
+        "risk15": 0.1263537906137184
+      },
+      {
+        "eta": 0.5,
+        "fast_path_frac": 0.9477848101265823,
+        "mean_latency_ms": 210.88036724676144,
+        "latency_reduction_pct": 75.79113932840275,
+        "e_aurc": 0.04258523527579062,
+        "auroc": 0.8307103715584069,
+        "cov15": 0.8765822784810127,
+        "risk15": 0.1263537906137184
+      },
+      {
+        "eta": 1.01,
+        "fast_path_frac": 1.0,
+        "mean_latency_ms": 174.2250473100768,
+        "latency_reduction_pct": 79.99913433906036,
+        "e_aurc": 0.042612743773255767,
+        "auroc": 0.8305349505479819,
+        "cov15": 0.8765822784810127,
+        "risk15": 0.1263537906137184
+      }
+    ],
+    "gemma4_e4b_gguf_q4": [
+      {
+        "eta": 0.0,
+        "fast_path_frac": 0.0,
+        "mean_latency_ms": 691.4298506330794,
+        "latency_reduction_pct": 0.0,
+        "e_aurc": 0.04099609678173939,
+        "auroc": 0.804706934079602,
+        "cov15": 0.9113924050632911,
+        "risk15": 0.12152777777777778
+      },
+      {
+        "eta": 0.005,
+        "fast_path_frac": 0.6186708860759493,
+        "mean_latency_ms": 379.80161582277395,
+        "latency_reduction_pct": 45.07011586569134,
+        "e_aurc": 0.04143547371155893,
+        "auroc": 0.8039004197761194,
+        "cov15": 0.9113924050632911,
+        "risk15": 0.12152777777777778
+      },
+      {
+        "eta": 0.01,
+        "fast_path_frac": 0.6740506329113924,
+        "mean_latency_ms": 337.8328556962089,
+        "latency_reduction_pct": 51.13996663770213,
+        "e_aurc": 0.041373345169197134,
+        "auroc": 0.8042307991293532,
+        "cov15": 0.9113924050632911,
+        "risk15": 0.12152777777777778
+      },
+      {
+        "eta": 0.03,
+        "fast_path_frac": 0.7072784810126582,
+        "mean_latency_ms": 320.9174930380016,
+        "latency_reduction_pct": 53.586398859672215,
+        "e_aurc": 0.041287740346987394,
+        "auroc": 0.8047652363184079,
+        "cov15": 0.9113924050632911,
+        "risk15": 0.12152777777777778
+      },
+      {
+        "eta": 0.08,
+        "fast_path_frac": 0.7721518987341772,
+        "mean_latency_ms": 283.7940849683865,
+        "latency_reduction_pct": 58.95547687035177,
+        "e_aurc": 0.04068668149275653,
+        "auroc": 0.8083799751243781,
+        "cov15": 0.9113924050632911,
+        "risk15": 0.12152777777777778
+      },
+      {
+        "eta": 0.15,
+        "fast_path_frac": 0.814873417721519,
+        "mean_latency_ms": 257.9323764240788,
+        "latency_reduction_pct": 62.695799698564706,
+        "e_aurc": 0.04044947746563793,
+        "auroc": 0.8099152674129353,
+        "cov15": 0.9129746835443038,
+        "risk15": 0.12131715771230503
+      },
+      {
+        "eta": 0.3,
+        "fast_path_frac": 0.8639240506329114,
+        "mean_latency_ms": 223.13156993680457,
+        "latency_reduction_pct": 67.72896487872148,
+        "e_aurc": 0.04006109320252328,
+        "auroc": 0.812509717039801,
+        "cov15": 0.8639240506329114,
+        "risk15": 0.10256410256410256
+      },
+      {
+        "eta": 0.5,
+        "fast_path_frac": 0.9113924050632911,
+        "mean_latency_ms": 199.22473560138567,
+        "latency_reduction_pct": 71.18655848905371,
+        "e_aurc": 0.04014137923640217,
+        "auroc": 0.8119266946517413,
+        "cov15": 0.8639240506329114,
+        "risk15": 0.10256410256410256
+      },
+      {
+        "eta": 1.01,
+        "fast_path_frac": 1.0,
+        "mean_latency_ms": 141.11343243677788,
+        "latency_reduction_pct": 79.59107025715288,
+        "e_aurc": 0.040102840124258826,
+        "auroc": 0.8121987717661692,
+        "cov15": 0.8639240506329114,
+        "risk15": 0.10256410256410256
+      }
+    ]
+  },
+  "qualitative_cases": {
+    "tau_15": 0.8507317073170731,
+    "cases": [
+      {
+        "panel": "(a) Auto-Cleared Defect",
+        "sample_id": "codebrim_test_id_image_0001430_crop_0000005",
+        "degradation": "clean",
+        "gt_label": "ExposedBars",
+        "gt_bin": "Defect",
+        "pred_bin": "Defect",
+        "u_vca": 0.004878048780487805,
+        "decision": "ACCEPT"
+      },
+      {
+        "panel": "(b) Auto-Cleared Intact",
+        "sample_id": "codebrim_test_id_image_0001229_crop_0000004",
+        "degradation": "clean",
+        "gt_label": "Background",
+        "gt_bin": "Intact",
+        "pred_bin": "Intact",
+        "u_vca": 0.6829268292682927,
+        "decision": "ACCEPT"
+      },
+      {
+        "panel": "(c) Escalated (Error Saved)",
+        "sample_id": "codebrim_test_id_image_0001412_crop_0000004",
+        "degradation": "rain_haze",
+        "gt_label": "Background",
+        "gt_bin": "Intact",
+        "pred_bin": "Defect",
+        "u_vca": 0.9951219512195122,
+        "decision": "ESCALATE"
+      },
+      {
+        "panel": "(d) Occlusion Failure",
+        "sample_id": "codebrim_test_id_image_0001132_crop_0000005",
+        "degradation": "occlusion",
+        "gt_label": "Background",
+        "gt_bin": "Intact",
+        "pred_bin": "Defect",
+        "u_vca": 0.13170731707317074,
+        "decision": "ACCEPT"
+      }
+    ]
+  },
+  "multilabel_codebrim": {
+    "convnext_tiny": {
+      "display": "ConvNeXt-Tiny (Sup.)",
+      "strict_acc": 0.7958860759493671,
+      "any_defect_acc": 0.8243670886075949,
+      "binary_acc": 0.9414556962025317,
+      "binary_fnr": 0.01882845188284519,
+      "any_e_aurc": 0.024783093087265035
+    },
+    "qwen3vl4b_hf_bf16": {
+      "display": "Qwen3-VL-4B (HF BF16)",
+      "strict_acc": 0.5363924050632911,
+      "any_defect_acc": 0.5838607594936709,
+      "binary_acc": 0.8164556962025317,
+      "binary_fnr": 0.0,
+      "any_e_aurc": 0.1340297903658828
+    },
+    "qwen3vl4b_hf_nf4": {
+      "display": "Qwen3-VL-4B (HF NF4)",
+      "strict_acc": 0.4778481012658228,
+      "any_defect_acc": 0.5411392405063291,
+      "binary_acc": 0.8212025316455697,
+      "binary_fnr": 0.0,
+      "any_e_aurc": 0.1838346645391898
+    },
+    "qwen3vl4b_gguf_q8": {
+      "display": "Qwen3-VL-4B (GGUF Q8)",
+      "strict_acc": 0.5379746835443038,
+      "any_defect_acc": 0.5901898734177216,
+      "binary_acc": 0.810126582278481,
+      "binary_fnr": 0.0,
+      "any_e_aurc": 0.1428416728371863
+    },
+    "qwen3vl4b_gguf_q4": {
+      "display": "Qwen3-VL-4B (GGUF Q4)",
+      "strict_acc": 0.5221518987341772,
+      "any_defect_acc": 0.5632911392405063,
+      "binary_acc": 0.8006329113924051,
+      "binary_fnr": 0.0,
+      "any_e_aurc": 0.14385379705543588
+    },
+    "qwen3vl8b_gguf_q4": {
+      "display": "Qwen3-VL-8B (GGUF Q4)",
+      "strict_acc": 0.48417721518987344,
+      "any_defect_acc": 0.5015822784810127,
+      "binary_acc": 0.8449367088607594,
+      "binary_fnr": 0.0041841004184100415,
+      "any_e_aurc": 0.17785783166822133
+    },
+    "internvl35_4b_gguf_q4": {
+      "display": "InternVL3.5-4B (GGUF Q4)",
+      "strict_acc": 0.2674050632911392,
+      "any_defect_acc": 0.38924050632911394,
+      "binary_acc": 0.7610759493670886,
+      "binary_fnr": 0.0,
+      "any_e_aurc": 0.22889869644804148
+    },
+    "gemma4_e4b_gguf_q4": {
+      "display": "Gemma-4-E4B (GGUF Q4)",
+      "strict_acc": 0.4224683544303797,
+      "any_defect_acc": 0.5142405063291139,
+      "binary_acc": 0.8481012658227848,
+      "binary_fnr": 0.006276150627615063,
+      "any_e_aurc": 0.2729863007737299
+    }
+  }
+}
