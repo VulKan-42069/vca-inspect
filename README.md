@@ -1,7 +1,7 @@
 # VCA-Inspect: Calibrated Selective Prediction & Conformal Abstention for Compact Local VLMs in Civil Infrastructure Inspection
 
 **Author:** Amir Hafizi Bin Musa (Universiti Teknologi MARA (UiTM), Malaysia)  
-**Email:** `amirhafizi443@gmail.com` · **Web:** https://yiorzhe.dev  
+**Web:** https://yiorzhe.dev · **ORCID:** [`0009-0001-8174-054X`](https://orcid.org/0009-0001-8174-054X)  
 **Manuscript Status:** Under peer review (*Journal of Information Technology in Construction — ITcon*). Unpublished manuscript PDFs and LaTeX sources are withheld from this repository during review and will be linked upon publication.
 
 ---

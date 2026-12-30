@@ -4,13 +4,8 @@ version = "0.1.0"
 description = "Calibrated Selective Prediction and Conformal Abstention for Compact Local VLMs in Civil Infrastructure Inspection"
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
-authors = [{ name = "Amir Hafizi Bin Musa", email = "amirhafizi443@gmail.com" }]
+authors = [{ name = "Amir Hafizi Bin Musa" }]
 license = { text = "MIT" }
-
-[project.urls]
-Homepage = "https://github.com/VulKan-42069/vca-inspect"
-Repository = "https://github.com/VulKan-42069/vca-inspect"
-Author = "https://yiorzhe.dev"
 dependencies = [
     "torch>=2.7.0",
     "torchvision>=0.22.0",
@@ -36,6 +31,11 @@ dependencies = [
     "pydantic>=2.10.0",
     "pyyaml>=6.0.2",
 ]
+
+[project.urls]
+Homepage = "https://github.com/VulKan-42069/vca-inspect"
+Repository = "https://github.com/VulKan-42069/vca-inspect"
+Author = "https://yiorzhe.dev"
 
 [[tool.uv.index]]
 name = "pytorch-cu128"
